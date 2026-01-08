@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lamar Holley - Portfolio</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+      }
+
+      header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 1.5rem 0;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      .header-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 2rem;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: opacity 0.3s;
+      }
+
+      nav a:hover {
+        opacity: 0.8;
+      }
+
+      .hero {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 6rem 2rem;
+        text-align: center;
+      }
+
+      .hero h2 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      .hero p {
+        font-size: 1.3rem;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      section {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+      }
+
+      section h2 {
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+        color: #667eea;
+        text-align: center;
+      }
+
+      .about-content {
+        max-width: 800px;
+        margin: 0 auto;
+        font-size: 1.1rem;
+        text-align: center;
+        color: #555;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .skill-card {
+        background: white;
+        padding: 2rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+
+      .skill-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+      }
+
+      .skill-card h3 {
+        color: #667eea;
+        margin-bottom: 0.5rem;
+        font-size: 1.3rem;
+      }
+
+      .skill-card p {
+        color: #666;
+      }
+
+      #about {
+        background: #f9f9f9;
+      }
+
+      #education {
+        background: white;
+      }
+
+      #experience {
+        background: #f9f9f9;
+      }
+
+      .education-item,
+      .experience-item {
+        background: white;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        border-left: 4px solid #667eea;
+      }
+
+      .education-item h3,
+      .experience-item h3 {
+        color: #667eea;
+        font-size: 1.4rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .education-item .institution,
+      .experience-item .organization {
+        color: #764ba2;
+        font-weight: 600;
+        margin-bottom: 0.3rem;
+      }
+
+      .education-item .year,
+      .experience-item .duration {
+        color: #888;
+        font-size: 0.9rem;
+        margin-bottom: 0.8rem;
+      }
+
+      .experience-item ul {
+        margin-left: 1.5rem;
+        color: #555;
+      }
+
+      .experience-item li {
+        margin-bottom: 0.5rem;
+      }
+
+      .achievements {
+        max-width: 900px;
+        margin: 2rem auto 0;
+      }
+
+      .achievements h3 {
+        color: #667eea;
+        margin-bottom: 1rem;
+        text-align: center;
+      }
+
+      .achievements ul {
+        background: white;
+        padding: 1.5rem 2rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      .achievements li {
+        color: #555;
+        margin-bottom: 0.8rem;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 768px) {
+        .header-container {
+          flex-direction: column;
+          gap: 1rem;
+        }
+
+        nav ul {
+          gap: 1rem;
+        }
+
+        .hero h2 {
+          font-size: 2rem;
+        }
+
+        .hero p {
+          font-size: 1.1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-container">
+        <h1>Lamar Holley</h1>
+        <nav>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <h2>Welcome to My Portfolio</h2>
+      <p>
+        Educator | Musician | Data Scientist | Master of Music from Berklee
+        College of Music
+      </p>
+      <div style="margin-top: 1.5rem; font-size: 1rem">
+        <p>
+          📍 Bountiful, UT | 📧 lamarholleyscoring@gmail.com | 📱 801-879-4650
+        </p>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <p>
+          Hello! I'm Lamar Holley, an experienced educator and musician with
+          over 20 years of teaching experience and a Master of Music from
+          Berklee College of Music. My career has been dedicated to making
+          learning engaging and accessible through innovative curriculum design,
+          music, and data-driven insights.
+        </p>
+        <p style="margin-top: 1rem">
+          As a 5th- and 6th-grade Humanities Teacher at Salt Lake Arts Academy,
+          I've developed comprehensive curricula that integrate the arts with
+          academic content. I'm also a songwriter and recording artist, creating
+          educational songs that make learning memorable and fun. My unique
+          combination of education, music production, and data science allows me
+          to approach problems creatively while grounding solutions in
+          evidence-based practices.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="education-item">
+        <h3>Master of Music</h3>
+        <div class="institution">Berklee College of Music</div>
+        <div class="year">2021 - 2023</div>
+      </div>
+      <div class="education-item">
+        <h3>Post-Baccalaureate Teacher Preparation Program (K-8)</h3>
+        <div class="institution">Western Governors University</div>
+        <div class="year">2007 - 2009</div>
+      </div>
+      <div class="education-item">
+        <h3>Bachelor of Arts in Music</h3>
+        <div class="institution">Brigham Young University</div>
+        <div class="year">1998 - 2001</div>
+      </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section id="experience">
+      <h2>Professional Experience</h2>
+
+      <div class="experience-item">
+        <h3>5th- and 6th-grade Humanities Teacher</h3>
+        <div class="organization">
+          Salt Lake Arts Academy, Salt Lake City, Utah
+        </div>
+        <div class="duration">August 2009 - June 2025</div>
+        <ul>
+          <li>
+            Designed and implemented comprehensive humanities curriculum
+            integrating arts and academics
+          </li>
+          <li>
+            Developed assessment strategies to measure student growth and
+            learning outcomes
+          </li>
+          <li>
+            Created original musicals including "Ancient: The Musical" and "The
+            Middle Ages Musical" to culminate student learning
+          </li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <h3>6th-grade Teacher</h3>
+        <div class="organization">
+          Legacy Preparatory Academy, North Salt Lake, Utah
+        </div>
+        <div class="duration">August 2008 - June 2009</div>
+      </div>
+
+      <div class="experience-item">
+        <h3>6th- and 4th-grade Teacher</h3>
+        <div class="organization">Lincoln Academy, Pleasant Grove, Utah</div>
+        <div class="duration">August 2006 - June 2008</div>
+        <ul>
+          <li>Teacher Trainer in Quantum Learning Delivery Methods</li>
+          <li>
+            Songwriter/Recording Artist of educational songs teaching K-8
+            curriculum
+          </li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <h3>Middle School/Elementary Teacher & Musical Director</h3>
+        <div class="organization">
+          Sandcastle Academy Private School, Woods Cross, Utah
+        </div>
+        <div class="duration">January 2002 - June 2006</div>
+        <ul>
+          <li>Taught all subjects for middle school and elementary students</li>
+          <li>
+            Songwriter, arranger, and musical director of educational songs
+          </li>
+          <li>Choir Teacher for grades 1-9</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <h3>English Area Teacher</h3>
+        <div class="organization">Missionary Training Center, Provo, Utah</div>
+        <div class="duration">January 1998 - January 2001</div>
+        <ul>
+          <li>Taught presentation and interpersonal skills</li>
+          <li>Instructed character education and values</li>
+          <li>Facilitated reading and application of informational texts</li>
+        </ul>
+      </div>
+
+      <div class="achievements">
+        <h3>Notable Achievements & Projects</h3>
+        <ul>
+          <li>
+            <strong
+              >Classroom Pop: A Day in the Life of Fifty Capitals (2007)</strong
+            >
+            - Songwriter, Recording Artist, and Producer of 38
+            educational/children's pop songs
+          </li>
+          <li>
+            <strong>Praxis II Elementary Education Content Knowledge</strong> -
+            ETS Recognition of Excellence (top 15% of all test takers)
+          </li>
+          <li>
+            <strong>Quantum Learning Network</strong> - Certificate of
+            Completion: Levels 1-5 (September 2006 - June 2007)
+          </li>
+          <li>
+            <strong>Institute for Multi-Sensory Education</strong> - Certificate
+            of Completion (January 2007)
+          </li>
+          <li>
+            <strong>WhyTry Certification</strong> - Character education and
+            behavioral intervention strategies (August 2006)
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Python & R</h3>
+          <p>
+            Advanced programming skills for data analysis, manipulation, and
+            automation using pandas, NumPy, and tidyverse.
+          </p>
+        </div>
+        <div class="skill-card">
+          <h3>Machine Learning</h3>
+          <p>
+            Experience with scikit-learn, TensorFlow, and PyTorch for building
+            predictive models and deep learning applications.
+          </p>
+        </div>
+        <div class="skill-card">
+          <h3>Data Visualization</h3>
+          <p>
+            Creating compelling visualizations with Matplotlib, Seaborn, Plotly,
+            and Tableau to communicate insights effectively.
+          </p>
+        </div>
+        <div class="skill-card">
+          <h3>SQL & Databases</h3>
+          <p>
+            Proficient in SQL for data querying, database design, and working
+            with PostgreSQL, MySQL, and MongoDB.
+          </p>
+        </div>
+        <div class="skill-card">
+          <h3>Statistical Analysis</h3>
+          <p>
+            Strong foundation in statistics including hypothesis testing,
+            regression analysis, and experimental design.
+          </p>
+        </div>
+        <div class="skill-card">
+          <h3>Big Data Tools</h3>
+          <p>
+            Experience with Apache Spark, Hadoop, and cloud platforms like AWS
+            and Azure for handling large-scale datasets.
+          </p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
